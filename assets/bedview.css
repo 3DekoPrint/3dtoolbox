@@ -1,7 +1,7 @@
 .bv-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:18px;align-items:start}
 @media(max-width:900px){.bv-grid{grid-template-columns:minmax(0,1fr)}}
 .bv-step{margin:0 0 14px}.bv-step h2{font-size:15px;margin:0 0 8px;display:flex;gap:8px;align-items:center}
-.bv-step h2 i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#1b1208;font-size:12px;font-weight:700}
+.bv-step h2 i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:12px;font-weight:700}
 .bv-step label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--ink-dim);min-width:0}
 .bv-step select,.bv-step input[type=number]{background:var(--panel-2);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:9px 10px;font-size:16px;font-family:inherit;min-width:0;width:100%}
 .bv-step select:focus,.bv-step input:focus,.bv-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
@@ -31,5 +31,5 @@
 .bv-radio{display:flex;gap:14px;font-size:14px;color:var(--ink)}
 .bv-radio label{flex-direction:row;align-items:center;gap:6px;color:var(--ink)}
 .bv-link{display:inline-block;margin-top:10px;color:var(--accent-2)}
-.bv-acts{margin:12px 0 0}.bv-main{background:var(--accent);color:#1b1208;border-color:var(--accent);font-weight:700;padding:10px 14px}
+.bv-acts{margin:12px 0 0}.bv-main{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:700;padding:10px 14px}
 #bvOrderHost{margin-top:4px}

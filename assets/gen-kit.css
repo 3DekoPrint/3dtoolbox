@@ -4,15 +4,15 @@
 .gk-cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 .gk-cv:active{cursor:grabbing}
 .gk-hud{position:absolute;left:14px;top:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;pointer-events:none}
-.gk-chip{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:6px 10px;border:1px solid rgba(234,243,237,.22);border-radius:6px;background:rgba(10,20,16,.55);color:#c8dccf}
+.gk-chip{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:6px 10px;border:1px solid rgba(238,241,248,.22);border-radius:6px;background:rgba(3,4,7,.55);color:#c3cde2}
 .gk-chip b{color:#fff;font-weight:600}
-.gk-fit{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12px;padding:6px 10px;border-radius:6px;border:1px solid rgba(234,243,237,.22);background:rgba(10,20,16,.55);color:#c8dccf}
+.gk-fit{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12px;padding:6px 10px;border-radius:6px;border:1px solid rgba(238,241,248,.22);background:rgba(3,4,7,.55);color:#c3cde2}
 .gk-fit i{width:8px;height:8px;border-radius:50%;background:#a9c9b8}
-.gk-fit.ok i{background:#5fd9a0}
+.gk-fit.ok i{background:#d4ff1f}
 .gk-fit.bad i{background:#f0a46a}
 .gk-fit.bad{border-color:#f0a46a;color:#fff}
 .gk-tip{position:absolute;right:16px;bottom:14px;font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#a9c9b8;opacity:.9;pointer-events:none}
-.gk-stat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 16px;border-radius:var(--r-sm);background:rgba(10,20,16,.8);border:1px solid rgba(234,243,237,.22);font-size:14px;color:#fff;opacity:0;transition:opacity .2s;pointer-events:none;text-align:center}
+.gk-stat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 16px;border-radius:var(--r-sm);background:rgba(3,4,7,.8);border:1px solid rgba(238,241,248,.22);font-size:14px;color:#fff;opacity:0;transition:opacity .2s;pointer-events:none;text-align:center}
 .gk-stat.on{opacity:1}.gk-stat.bad{border-color:#f0a46a}
 .gk-tabs{display:flex;gap:6px;margin:16px 0 0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:2px}
 .gk-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border:1px solid var(--sel-line);border-radius:var(--r-sm);background:var(--sel);color:var(--ink);font:600 14px/1 var(--f-text);cursor:pointer}
@@ -34,7 +34,7 @@
 .gk-num{display:grid;grid-template-columns:1fr 92px;gap:10px;align-items:center}
 .gk-num input[type=range]{width:100%;accent-color:var(--accent);min-width:0}
 .gk-sticky{position:sticky;bottom:10px;z-index:20;margin-top:16px}
-.gk-dock-top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--panel);box-shadow:0 10px 30px rgba(19,34,27,.16)}
+.gk-dock-top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--panel);box-shadow:0 10px 30px rgba(3,4,7,.16)}
 .gk-est{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
 .gk-m{display:flex;flex-direction:column;line-height:1.15}
 .gk-m b{font:700 18px var(--f-display);color:var(--ink)}
@@ -97,7 +97,7 @@
 .gk-th0{display:grid;place-items:center;color:#7fb39a;font:700 34px var(--f-display)}
 .gk-rows.gk-cards a:hover{background:var(--sel)}
 @media(max-width:700px){.gk-rows.gk-cards{grid-template-columns:repeat(2,1fr);gap:12px}.gk-rows.gk-cards a b{font-size:14px}.gk-rows.gk-cards a>span:not(.gk-th){display:none}}
-.gk-ext{margin:28px 0 8px;padding:14px 18px;border:1px solid var(--bd,rgba(0,0,0,.12));border-radius:14px;background:var(--bg2,rgba(16,90,60,.06))}
+.gk-ext{margin:28px 0 8px;padding:14px 18px;border:1px solid var(--bd,rgba(0,0,0,.12));border-radius:14px;background:var(--bg2,rgba(21,88,201,.07))}
 .gk-ext b{display:block;margin-bottom:4px}
 .gk-ext p{margin:0;font-size:.95rem;line-height:1.5}
 
