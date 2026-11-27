@@ -1743,4 +1743,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://3dtoolbox.info/filament-preisvergleich.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://3dtoolbox.info/filament-preisvergleich.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dtoolbox.info/en/filament-price-comparison.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dtoolbox.info/filament-preisvergleich.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dtoolbox.info/en/filament-price-comparison.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://3dtoolbox.info/filament-preisvergleich.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dtoolbox.info/en/filament-price-comparison.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dtoolbox.info/filament-preisvergleich.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dtoolbox.info/filament-shops.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://3dtoolbox.info/filament-shops.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dtoolbox.info/en/filament-shops.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dtoolbox.info/filament-shops.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dtoolbox.info/en/filament-shops.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://3dtoolbox.info/filament-shops.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dtoolbox.info/en/filament-shops.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dtoolbox.info/filament-shops.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

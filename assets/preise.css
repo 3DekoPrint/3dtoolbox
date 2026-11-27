@@ -1,0 +1,13 @@
+.pv-status{margin:0 0 14px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--panel-2);font-size:14.5px}
+.pv-sum th,.pv-sum td{white-space:nowrap}.pv-sum td:not(:first-child),.pv-sum th:not(:first-child){text-align:right}
+.pv-filters{align-items:end}.pv-chk{display:flex!important;align-items:center;gap:8px;flex-direction:row!important}.pv-chk input{width:18px;height:18px;accent-color:var(--accent)}
+.pv-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.pv-item{display:flex;flex-direction:column;gap:6px;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--panel)}
+.pv-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pv-top small{color:var(--ink-dim)}
+.pv-name{font-size:14.5px;line-height:1.3;overflow-wrap:anywhere}
+.pv-prices{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.pv-kg{font:700 18px var(--f-display);color:var(--accent)}.pv-p{font-weight:600}.pv-uvp{color:var(--ink-dim);font-size:13px}
+.pv-sav,.pv-med{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--line)}.pv-med{color:var(--accent-2);border-color:var(--accent-2)}
+.pv-buy{margin-top:auto;align-self:flex-start;font-size:13px;color:var(--accent-2)}
+.pv-shops td small{color:var(--ink-dim);overflow-wrap:anywhere}
+.pv-shops td,.pv-shops th{vertical-align:top}
