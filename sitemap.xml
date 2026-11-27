@@ -1725,4 +1725,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://3dtoolbox.info/drucker-finder.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://3dtoolbox.info/drucker-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dtoolbox.info/en/printer-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dtoolbox.info/drucker-finder.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://3dtoolbox.info/en/printer-finder.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://3dtoolbox.info/drucker-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dtoolbox.info/en/printer-finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dtoolbox.info/drucker-finder.html"/>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
