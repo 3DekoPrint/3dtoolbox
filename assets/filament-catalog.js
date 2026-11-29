@@ -5,7 +5,7 @@
    (mit deinen Affiliate-IDs) aufgebaut sind. Finder und Datenbank lesen nur noch
    diese Datei.
 
-   AKTIV (zugelassen):  Sunlu (UpPromote) · Elegoo (Impact) · Recreus (Awin) · Redline Filament (Awin) · Anycubic (Awin) · Azurefilm (Awin) · 3DJake (Awin, zusätzlich) · Filamentor (eigener Code)
+   AKTIV (zugelassen):  Sunlu (UpPromote) · Elegoo (Impact) · Recreus (Awin) · Redline Filament (Awin) · Anycubic (Awin) · Azurefilm (Awin) · 3DJake (Awin, zusätzlich) · Filamentor (eigener Code) · eSUN-Shop (Awin, Markenebene)
 
    ANBIETER AKTIVIEREN:  Den passenden Block unter "PROVIDERS" bzw. "ROWS" weiter
    unten suchen und die Kommentarzeichen "//" am Zeilenanfang entfernen.
@@ -1538,6 +1538,14 @@
       if (!seen[key]) { it.shops = [{ shop: it.shop, url: it.url }]; seen[key] = it; merged.push(it); return; }
       var first = seen[key], dup = first.shops.some(function (s) { return s.shop === it.shop; });
       if (!dup) first.shops.push({ shop: it.shop, url: it.url });
+    });
+    // eSUN: Awin Merchant 99267 (zugelassen). Markenebene: der Hersteller-Shop hat keine
+    // Einzelfarb-Seiten, daher führt der Button bei jedem eSUN-Eintrag zur eSUN-Startseite.
+    var ESUN_URL = awin(99267, 'https://www.esun3d.com/');
+    merged.forEach(function (it) {
+      if (it.brand === 'eSUN' && !it.shops.some(function (s) { return s.shop === 'eSUN-Shop'; })) {
+        it.shops.push({ shop: 'eSUN-Shop', url: ESUN_URL });
+      }
     });
     return merged;
   }
